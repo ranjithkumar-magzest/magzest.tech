@@ -62,7 +62,7 @@ function build(meta, templates) {
 
   const extra = meta.EXTRA_SCRIPT;
   const foot = render(templates.foot, {
-    EXTRA_SCRIPT_TAG: extra ? `<script defer src="js/${extra}.min.js?v=6"></script>\n` : "",
+    EXTRA_SCRIPT_TAG: extra ? `<script defer src="js/${extra}.min.js?v=7"></script>\n` : "",
   });
 
   return head + meta.MAIN + "\n" + foot;

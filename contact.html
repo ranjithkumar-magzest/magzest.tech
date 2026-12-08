@@ -93,36 +93,36 @@
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
         <div class="grid sm:grid-cols-2 gap-5">
           <div>
-            <label for="contact-first-name" class="block text-sm font-medium mb-1.5">First Name</label>
-            <input id="contact-first-name" name="first_name" type="text" required maxlength="40" autocomplete="given-name" placeholder="Jane" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+            <label for="contact-first-name" class="sr-only">First Name</label>
+            <input id="contact-first-name" name="first_name" type="text" required maxlength="40" autocomplete="given-name" placeholder="First name" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
           </div>
           <div>
-            <label for="contact-last-name" class="block text-sm font-medium mb-1.5">Last Name</label>
-            <input id="contact-last-name" name="last_name" type="text" required maxlength="80" autocomplete="family-name" placeholder="Doe" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
-          </div>
-        </div>
-        <div class="grid sm:grid-cols-2 gap-5">
-          <div>
-            <label for="contact-email" class="block text-sm font-medium mb-1.5">Email Address</label>
-            <input id="contact-email" name="email" type="email" required maxlength="100" autocomplete="email" placeholder="jane@example.com" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
-          </div>
-          <div>
-            <label for="contact-phone" class="block text-sm font-medium mb-1.5">Mobile</label>
-            <input id="contact-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+91 98765 43210" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+            <label for="contact-last-name" class="sr-only">Last Name</label>
+            <input id="contact-last-name" name="last_name" type="text" required maxlength="80" autocomplete="family-name" placeholder="Last name" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
           </div>
         </div>
         <div class="grid sm:grid-cols-2 gap-5">
           <div>
-            <label for="contact-city" class="block text-sm font-medium mb-1.5">City</label>
-            <input id="contact-city" name="city" type="text" maxlength="100" autocomplete="address-level2" placeholder="Hyderabad" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+            <label for="contact-email" class="sr-only">Email Address</label>
+            <input id="contact-email" name="email" type="email" required maxlength="100" autocomplete="email" placeholder="Email address" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
           </div>
           <div>
-            <label for="contact-state" class="block text-sm font-medium mb-1.5">State</label>
-            <input id="contact-state" name="state" type="text" maxlength="100" autocomplete="address-level1" placeholder="Telangana" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+            <label for="contact-phone" class="sr-only">Mobile</label>
+            <input id="contact-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="Mobile" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="contact-city" class="sr-only">City</label>
+            <input id="contact-city" name="city" type="text" maxlength="100" autocomplete="address-level2" placeholder="City" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+          </div>
+          <div>
+            <label for="contact-state" class="sr-only">State</label>
+            <input id="contact-state" name="state" type="text" maxlength="100" autocomplete="address-level1" placeholder="State" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
           </div>
         </div>
         <div>
-          <label for="contact-message" class="block text-sm font-medium mb-1.5">Message</label>
+          <label for="contact-message" class="sr-only">Message</label>
           <textarea id="contact-message" name="message" rows="5" placeholder="Tell us about your project or goals…" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600"></textarea>
         </div>
         <button id="contact-submit" type="submit" class="btn-glow w-full sm:w-auto bg-blue-900 hover:bg-blue-950 text-white font-semibold px-8 py-3.5 rounded-md inline-flex items-center justify-center gap-2">

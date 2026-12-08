@@ -14,6 +14,7 @@
 
   const nameInput = document.getElementById("app-name");
   const emailInput = document.getElementById("app-email");
+  const phoneInput = document.getElementById("app-phone");
   const positionSelect = document.getElementById("app-position");
   const resumeInput = document.getElementById("app-resume");
   const resumeLabel = document.getElementById("resume-filename");
@@ -42,7 +43,7 @@
     e.preventDefault();
     let valid = true;
 
-    [nameInput, emailInput, positionSelect].forEach((el) => el && window.MagzestForm.clearError(el));
+    [nameInput, emailInput, phoneInput, positionSelect].forEach((el) => el && window.MagzestForm.clearError(el));
     if (errorBox) errorBox.classList.add("hidden");
 
     if (!nameInput.value.trim()) {
@@ -51,6 +52,14 @@
     }
     if (!window.MagzestForm.validateEmail(emailInput.value.trim())) {
       window.MagzestForm.showError(emailInput, "Please enter a valid email address.");
+      valid = false;
+    }
+    const phone = phoneInput.value.trim();
+    if (!phone) {
+      window.MagzestForm.showError(phoneInput, "Please enter your mobile number.");
+      valid = false;
+    } else if (!window.MagzestForm.validatePhone(phone)) {
+      window.MagzestForm.showError(phoneInput, "Please enter a valid mobile number.");
       valid = false;
     }
     if (!positionSelect.value) {

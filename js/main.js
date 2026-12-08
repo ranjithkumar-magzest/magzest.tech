@@ -214,6 +214,7 @@
         let message = "";
         if (field.required && !value) message = "This field is required.";
         else if (field.type === "email" && value && !window.MagzestForm.validateEmail(value)) message = "Enter a valid email address.";
+        else if (field.type === "tel" && value && !window.MagzestForm.validatePhone(value)) message = "Enter a valid mobile number.";
         if (!message) return window.MagzestForm.clearError(field);
         window.MagzestForm.showError(field, message);
         if (!firstInvalid) firstInvalid = field;
@@ -389,6 +390,11 @@
       return kind === "contact" ? this.submitToBigin(form) : this.submitToFormSubmit(form, kind);
     },
     validateEmail: (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email),
+    // Digits with optional +, spaces, dashes, dots or brackets; 7 to 15 digits.
+    validatePhone: (phone) => {
+      const digits = (phone.match(/\d/g) || []).length;
+      return /^\+?[\d\s().-]+$/.test(phone) && digits >= 7 && digits <= 15;
+    },
     showError(input, message) {
       this.clearError(input);
       const err = document.createElement("p");

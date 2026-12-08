@@ -147,11 +147,11 @@
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
       <input type="hidden" name="source" value="Consultation request" />
       <div class="grid grid-cols-2 gap-3">
-        <div><input type="text" name="first_name" maxlength="40" autocomplete="given-name" aria-label="First name" placeholder="First name" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>
-        <div><input type="text" name="last_name" required maxlength="80" autocomplete="family-name" aria-label="Last name" placeholder="Last name" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>
+        <div><input type="text" name="first_name" required maxlength="40" autocomplete="given-name" aria-label="First name" placeholder="First name *" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>
+        <div><input type="text" name="last_name" required maxlength="80" autocomplete="family-name" aria-label="Last name" placeholder="Last name *" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>
       </div>
-      <input type="email" name="email" maxlength="100" autocomplete="email" aria-label="Email address" placeholder="Email address" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
-      <input type="tel" name="phone" maxlength="30" autocomplete="tel" aria-label="Mobile" placeholder="Mobile" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+      <input type="email" name="email" required maxlength="100" autocomplete="email" aria-label="Email address" placeholder="Email address *" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
+      <input type="tel" name="phone" required maxlength="30" autocomplete="tel" aria-label="Mobile" placeholder="Mobile *" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" />
       <div class="grid grid-cols-2 gap-3">
         <div><input type="text" name="city" maxlength="100" autocomplete="address-level2" aria-label="City" placeholder="City" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>
         <div><input type="text" name="state" maxlength="100" autocomplete="address-level1" aria-label="State" placeholder="State" class="w-full rounded-md px-4 py-3 text-sm bg-slate-100 border border-transparent focus:outline-none focus:border-blue-600" /></div>

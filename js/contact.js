@@ -13,6 +13,7 @@
   const firstNameInput = document.getElementById("contact-first-name");
   const lastNameInput = document.getElementById("contact-last-name");
   const emailInput = document.getElementById("contact-email");
+  const phoneInput = document.getElementById("contact-phone");
   const messageInput = document.getElementById("contact-message");
   const submitBtn = document.getElementById("contact-submit");
   const submitLabel = document.getElementById("contact-submit-label");
@@ -22,16 +23,31 @@
     e.preventDefault();
     let valid = true;
 
-    [firstNameInput, lastNameInput, emailInput, messageInput].forEach((el) => el && window.MagzestForm.clearError(el));
+    [firstNameInput, lastNameInput, emailInput, phoneInput, messageInput].forEach((el) => el && window.MagzestForm.clearError(el));
 
-    // Only Last Name is required (it's the one mandatory field in Bigin).
+    // Name, email and mobile are all required.
+    if (!firstNameInput.value.trim()) {
+      window.MagzestForm.showError(firstNameInput, "Please enter your first name.");
+      valid = false;
+    }
     if (!lastNameInput.value.trim()) {
       window.MagzestForm.showError(lastNameInput, "Please enter your last name.");
       valid = false;
     }
     const email = emailInput.value.trim();
-    if (email && !window.MagzestForm.validateEmail(email)) {
+    if (!email) {
+      window.MagzestForm.showError(emailInput, "Please enter your email address.");
+      valid = false;
+    } else if (!window.MagzestForm.validateEmail(email)) {
       window.MagzestForm.showError(emailInput, "Please enter a valid email address.");
+      valid = false;
+    }
+    const phone = phoneInput.value.trim();
+    if (!phone) {
+      window.MagzestForm.showError(phoneInput, "Please enter your mobile number.");
+      valid = false;
+    } else if (!window.MagzestForm.validatePhone(phone)) {
+      window.MagzestForm.showError(phoneInput, "Please enter a valid mobile number.");
       valid = false;
     }
 

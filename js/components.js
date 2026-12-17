@@ -183,5 +183,6 @@
   inject("site-header", headerHTML());
   inject("site-footer", footerHTML());
   inject("site-booking-modal", bookingModalHTML());
-  inject("site-cookie-consent", cookieConsentHTML());
+  // Site cookie banner removed: only Zoho's own cookie notice is shown.
+  // inject("site-cookie-consent", cookieConsentHTML());
 })();
